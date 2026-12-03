@@ -676,7 +676,27 @@ window.EF5560_LECTURES_BLOCK1 = [
               "Net Sharpe, drawdown, CAPM alpha"
             ]
           ]
-        }
+        },
+        "slideStart": 2,
+        "slideEnd": 7,
+        "slidePins": [
+          {
+            "p": 2,
+            "lbl": "Slide 2 · Precision vs OOS"
+          },
+          {
+            "p": 5,
+            "lbl": "Slide 5 · Process Discipline"
+          }
+        ],
+        "takeawaysEn": [
+          "Separate three questions: in-sample association (slope/p-value), out-of-sample forecast accuracy (OOS R²), and economic value after risk & costs.",
+          "A regression only matters inside a disciplined pipeline protecting timing, testing, execution, and monitoring."
+        ],
+        "zhSummary": "先把“可预测性”拆成三层：样本内关联（斜率与 p 值）、样本外预测精度（OOS R²）和扣风险成本后的经济价值，三者绝不能混为一谈。",
+        "keepInMind": [
+          "Slide 5: A regression matters only inside a process that protects timing, testing, execution, and monitoring."
+        ]
       },
       {
         "heading": "2. 拟合前先探索：散点图、十分位分箱与极端值纪律",
@@ -693,7 +713,32 @@ window.EF5560_LECTURES_BLOCK1 = [
         "formula": {
           "en": "x̄<sub>j</sub> = <span class=\"math-frac\"><span class=\"num\">1</span><span class=\"den\">n<sub>j</sub></span></span> ∑<sub>t∈j</sub> x<sub>t−1</sub>, &nbsp; r̄<sub>j</sub> = <span class=\"math-frac\"><span class=\"num\">1</span><span class=\"den\">n<sub>j</sub></span></span> ∑<sub>t∈j</sub> r<sub>t</sub> &nbsp;|&nbsp; corr(x, y) = <span class=\"math-frac\"><span class=\"num\">cov(x, y)</span><span class=\"den\">sd(x) sd(y)</span></span>",
           "zh": "十分位分箱组内均值（平滑高噪声）与皮尔逊相关系数公式"
-        }
+        },
+        "slideStart": 8,
+        "slideEnd": 16,
+        "slidePins": [
+          {
+            "p": 10,
+            "lbl": "Slide 10 · Forecast Month"
+          },
+          {
+            "p": 12,
+            "lbl": "Slide 12 · Noisy Clouds"
+          },
+          {
+            "p": 15,
+            "lbl": "Slide 15 · Small Slopes"
+          }
+        ],
+        "takeawaysEn": [
+          "Inspect scatter plots and 10 equal-count pre-test bins (180m train) before fitting—check whether one outlier drives the whole slope.",
+          "Short-horizon return associations are naturally tiny; read both economic magnitude and statistical uncertainty."
+        ],
+        "zhSummary": "拟合前先画散点图与训练集 10 等频分箱，核查是否由极端离群点主导；短期收益关联本身很微弱，必须同时看经济幅度与统计不确定性。",
+        "keepInMind": [
+          "Slide 10: The row is labeled by the forecast month; its predictors stop one month earlier.",
+          "Slide 15: All three linear associations are small—short-horizon returns behave this way."
+        ]
       },
       {
         "heading": "3. 简单线性回归：经济单位解读、标准误与低 R²",
@@ -774,7 +819,49 @@ window.EF5560_LECTURES_BLOCK1 = [
               "1.8%"
             ]
           ]
-        }
+        },
+        "slideStart": 17,
+        "slideEnd": 27,
+        "slidePins": [
+          {
+            "p": 18,
+            "lbl": "Slide 18 · Sample Summary"
+          },
+          {
+            "p": 23,
+            "lbl": "Slide 23 · Low R² Normal"
+          },
+          {
+            "p": 24,
+            "lbl": "Slide 24 · 3 Predictors"
+          },
+          {
+            "p": 26,
+            "lbl": "Slide 26 · MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Read OLS slope in exact economic units (e.g. +0.6 pp per unit); test precision with t = β̂ / SE(β̂) and p-value.",
+          "Low R² (0.1%–1.8%) is normal for monthly equity returns—weak signal relative to noise, not a broken regression."
+        ],
+        "zhSummary": "回归斜率必须带单位解读，并结合标准误与 p 值看精度；月度股票收益的低 R²（0.1%–1.8%）完全正常，说明信噪比天然很低。",
+        "keepInMind": [
+          "Slide 23: Low R² is normal for short-horizon returns. It says the signal is weak relative to the noise."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec02-q1",
+            "badge": "Slide 26 · MCQ",
+            "title": "Interpreting a Regression Slope"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec02-q2",
+            "badge": "Slide 27 · MCQ",
+            "title": "Statistical Precision and Model Fit"
+          }
+        ]
       },
       {
         "heading": "4. 多元回归、共线性（Kitchen Sink）与训练集标准化",
@@ -792,7 +879,46 @@ window.EF5560_LECTURES_BLOCK1 = [
         "formula": {
           "en": "z<sub>j,t</sub> = <span class=\"math-frac\"><span class=\"num\">x<sub>j,t</sub> − x̄<sub>j,train</sub></span><span class=\"den\">s<sub>j,train</sub></span></span>",
           "zh": "训练集 Z-Score 标准化：每变动 1 单位代表变动 1 个训练集标准差；严禁用全样本或测试集重算"
-        }
+        },
+        "slideStart": 28,
+        "slideEnd": 35,
+        "slidePins": [
+          {
+            "p": 29,
+            "lbl": "Slide 29 · Kitchen Sink"
+          },
+          {
+            "p": 30,
+            "lbl": "Slide 30 · 0.74 Collinearity"
+          },
+          {
+            "p": 33,
+            "lbl": "Slide 33 · Train-Only Scaling"
+          }
+        ],
+        "takeawaysEn": [
+          "Correlated predictors (momentum vs. MA gap corr = 0.74) are normal in finance, making individual multiple-OLS slopes unstable (Welch & Goyal 2008 RFS kitchen sink).",
+          "Adding variables to nested OLS never raises training SSE (and never lowers in-sample R²); always standardize using training-sample mean/SD only."
+        ],
+        "zhSummary": "高相关因子（如动量与均线偏离相关系数 0.74）会让多元回归斜率不稳定；嵌套 OLS 加变量永远不会提高训练 SSE；标准化参数必须仅来自训练集。",
+        "keepInMind": [
+          "Slide 29: Putting every available predictor into one regression is the kitchen sink of Welch and Goyal (2008 RFS).",
+          "Slide 30: Momentum and the moving-average gap have a 0.74 pre-test correlation."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "examA",
+            "id": "examA-A2",
+            "badge": "Exam A · A2",
+            "title": "Nested OLS Fitting Errors"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A3",
+            "badge": "Exam B · A3",
+            "title": "In-Sample R² Comparison"
+          }
+        ]
       },
       {
         "heading": "5. 样本内显著 ≠ 样本外有效：CSI 300 宏观案例",
@@ -804,6 +930,34 @@ window.EF5560_LECTURES_BLOCK1 = [
         "paragraphsEn": [
           "Slides 35–36 and 52 illustrate a classic warning using four China macro predictors lagged two months (export YoY, import YoY, OECD CLI gap, 12m REER change) to forecast monthly CSI 300 log returns (note: later data revisions remain, so it is not a real-time vintage test).",
           "In the 180-month training sample, import growth is highly significant (β̂ = −0.15, p = 0.001), the joint F-test has p = 0.026, and training R² reaches 6.1%. Yet on the untouched 60-month test (Jul 2021–Jun 2026), OOS R² collapses to −13.2% vs. MA(12), with hit rate 48.3% vs. 56.7%."
+        ],
+        "slideStart": 36,
+        "slideEnd": 38,
+        "slidePins": [
+          {
+            "p": 36,
+            "lbl": "Slide 36 · Precision vs Test"
+          },
+          {
+            "p": 52,
+            "lbl": "Slide 52 · CSI 300 −13.2%"
+          }
+        ],
+        "takeawaysEn": [
+          "CSI 300 macro case: strong in-sample fit (R² = 6.1%, p = 0.001) collapses to −13.2% test OOS R² vs. MA(12) and 48.3% hit rate.",
+          "In-sample statistical significance never guarantees out-of-sample forecast gains."
+        ],
+        "zhSummary": "沪深 300 宏观案例说明：样本内极显著（R²=6.1%, p=0.001）在未触碰的 60 个月测试集上照样可能跌至 -13.2% 的样本外 R²。",
+        "keepInMind": [
+          "Slide 52: On the untouched test, OOS R² = −13.2% versus MA(12), and the hit rate is 48.3%."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "examB",
+            "id": "examB-A1",
+            "badge": "Exam B · A1",
+            "title": "Coefficient Significance vs. Test Forecast Error"
+          }
         ]
       },
       {
@@ -888,7 +1042,27 @@ window.EF5560_LECTURES_BLOCK1 = [
               "Tune or switch models after seeing results"
             ]
           ]
-        }
+        },
+        "slideStart": 39,
+        "slideEnd": 43,
+        "slidePins": [
+          {
+            "p": 40,
+            "lbl": "Slide 40 · 144/36/60 Split"
+          },
+          {
+            "p": 41,
+            "lbl": "Slide 41 · Fixed/Expanding/Rolling"
+          }
+        ],
+        "takeawaysEn": [
+          "Respect strict time order: 144m Development → 36m Validation → 180m Refit → 60m untouched Test.",
+          "Fixed holdout is the cleanest first test; expanding uses all history; rolling adapts to regime shifts at higher estimation variance."
+        ],
+        "zhSummary": "严格按时间顺序切分（144 月训练 / 36 月验证 / 180 月重估 / 60 月测试）；固定切分最直观，扩展窗口用全部历史，滚动窗口适应结构变化但方差更大。",
+        "keepInMind": [
+          "Slide 41: A fixed holdout is the simplest first check. Expanding and rolling designs make more use of recent history."
+        ]
       },
       {
         "heading": "7. 样本外三大固定评估准则与基准匹配",
@@ -904,7 +1078,36 @@ window.EF5560_LECTURES_BLOCK1 = [
         "formula": {
           "en": "MSE = <span class=\"math-frac\"><span class=\"num\">1</span><span class=\"den\">T</span></span> ∑<sub>t</sub> (r<sub>t</sub> − r̂<sub>t</sub>)<sup>2</sup> &nbsp;|&nbsp; R<sub>OOS</sub><sup>2</sup> = 1 − <span class=\"math-frac\"><span class=\"num\">∑<sub>t</sub> (r<sub>t</sub> − r̂<sub>t</sub>)<sup>2</sup></span><span class=\"den\">∑<sub>t</sub> (r<sub>t</sub> − r̂<sub>t</sub><sup>b</sup>)<sup>2</sup></span></span> &nbsp;|&nbsp; HitRate = <span class=\"math-frac\"><span class=\"num\">1</span><span class=\"den\">T</span></span> ∑<sub>t</sub> I{sign(r̂<sub>t</sub>) = sign(r<sub>t</sub>)}",
           "zh": "样本外均方误差、相对基准的样本外 R²（正值代表击败基准，负值代表跑输）以及方向胜率"
-        }
+        },
+        "slideStart": 44,
+        "slideEnd": 48,
+        "slidePins": [
+          {
+            "p": 45,
+            "lbl": "Slide 45 · OOS R² Benchmark"
+          },
+          {
+            "p": 48,
+            "lbl": "Slide 48 · Hit Rate Base Rate"
+          }
+        ],
+        "takeawaysEn": [
+          "OOS R² = 1 − SSE_model / SSE_MA(12) requires a target-matched benchmark (lagged MA(12), never full-sample mean).",
+          "Directional hit rate must be judged against the majority-sign base rate (e.g. 65% positive months in U.S.)."
+        ],
+        "zhSummary": "样本外 R² 必须指明目标与匹配基准（大盘用滞后 MA(12)，绝不能用全样本均值）；方向命中率必须对照多数方向基准率才有意义。",
+        "keepInMind": [
+          "Slide 45: OOS R² has no target-free meaning: always state the target, benchmark forecast, and sample.",
+          "Slide 48: MA(12) benchmarks MSE. Sign accuracy instead competes with the majority sign."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "examA",
+            "id": "examA-C1",
+            "badge": "Exam A · C1 (10m)",
+            "title": "Out-of-Sample R² vs. Lagged MA(12)"
+          }
+        ]
       },
       {
         "heading": "8. 三市场样本外实证对比与异常排错顺序",
@@ -980,7 +1183,39 @@ window.EF5560_LECTURES_BLOCK1 = [
               "Sensitive to macro & regime shifts"
             ]
           ]
-        }
+        },
+        "slideStart": 49,
+        "slideEnd": 56,
+        "slidePins": [
+          {
+            "p": 47,
+            "lbl": "Slide 47 · 3-Market OOS"
+          },
+          {
+            "p": 49,
+            "lbl": "Slide 49 · HSI MSE vs Sign"
+          },
+          {
+            "p": 54,
+            "lbl": "Slide 54 · MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Common OLS beats MA(12) on 60m test OOS R² across all 3 markets (SPY +6.6%, HSI +4.4%, CSI 300 +4.3%), yet HSI calls sign right in only 25/60 months.",
+          "Debug systematically: timing/lag → scaling → benchmark match → outliers → model choice."
+        ],
+        "zhSummary": "三市场测试集 OLS 均小幅跑赢 MA(12) 均方误差，但恒指方向只猜对 25/60 个月——MSE 与方向命中率可出现分歧；排查异常优先查时点、标准化与基准口径。",
+        "keepInMind": [
+          "Slide 49: The Hang Seng forecast beats MA(12) on MSE yet calls the sign right in 25 of 60 months."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec02-q3",
+            "badge": "Slide 54 · MCQ",
+            "title": "Would You Use This Forecast?"
+          }
+        ]
       }
     ],
     "examTraps": [
@@ -998,7 +1233,9 @@ window.EF5560_LECTURES_BLOCK1 = [
       "【课堂直觉示例】老师结合 Fama 有效市场假说解释：在长达数十年的长期尺度上美股趋于有效，但在日度、月度等短期窗口存在短暂可交易的定价偏离，这正是主动量化投资行业存在的土壤。",
       "【课堂直觉示例】关于方向胜率的“猴子策略（monkey strategy）”直觉：由于美股长期上涨月份占比接近 60%，闭眼永远猜涨就能拿到约 60% 胜率，因此单看“超过 50%”毫无意义，必须与该市场自身的正收益基础比率相比。",
       "【课堂直觉示例】老师对比金融统计与医学/工程实验：实验室可以剔除超过 3 倍标准差的异常实验点，但金融市场只有一条不可重演的真实历史轨迹，2008 年金融危机或疫情暴跌正是理解风险最稀缺的样本，绝不能删掉。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec02_Regression_Vibe_Coding.pdf",
+    "totalSlides": 56
   },
   {
     "id": "lec03",

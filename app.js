@@ -42,17 +42,17 @@ const DEFAULT_STATE = {
 
 const SLIDE_PDF_META = {
   1: { path: 'resources/slides/Lec01_Data_and_Vibe_Coding.pdf', pages: 58, imgDir: 'resources/slide_imgs/lec01' },
-  2: { path: 'resources/slides/Lec02_Regression_Vibe_Coding.pdf', pages: 56 },
+  2: { path: 'resources/slides/Lec02_Regression_Vibe_Coding.pdf', pages: 56, imgDir: 'resources/slide_imgs/lec02' },
   3: { path: 'resources/slides/Lec03_Linear_Machine_Learning.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec03' },
   4: { path: 'resources/slides/Lec04_Nonlinear_Machine_Learning.pdf', pages: 56, imgDir: 'resources/slide_imgs/lec04' },
   5: { path: 'resources/slides/Lec05_Interpretable_Machine_Learning_and_Portfolio_Decisions.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec05' },
-  6: { path: 'resources/slides/Lec06_FinTech_Overview_and_Blockchain.pdf', pages: 54 },
-  7: { path: 'resources/slides/Lec07_Bitcoin_and_Ethereum.pdf', pages: 54 },
-  8: { path: 'resources/slides/Lec08_DeFi_NFT_and_RWA.pdf', pages: 54 },
-  9: { path: 'resources/slides/Lec09_Stablecoins_and_CBDCs.pdf', pages: 54 },
-  10: { path: 'resources/slides/Lec10_Payment_Systems.pdf', pages: 54 },
-  11: { path: 'resources/slides/Lec11_Lending_and_Crowdfunding.pdf', pages: 54 },
-  12: { path: 'resources/slides/Lec12_Robo_Cybersecurity_and_RegTech.pdf', pages: 40 }
+  6: { path: 'resources/slides/Lec06_FinTech_Overview_and_Blockchain.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec06' },
+  7: { path: 'resources/slides/Lec07_Bitcoin_and_Ethereum.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec07' },
+  8: { path: 'resources/slides/Lec08_DeFi_NFT_and_RWA.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec08' },
+  9: { path: 'resources/slides/Lec09_Stablecoins_and_CBDCs.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec09' },
+  10: { path: 'resources/slides/Lec10_Payment_Systems.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec10' },
+  11: { path: 'resources/slides/Lec11_Lending_and_Crowdfunding.pdf', pages: 54, imgDir: 'resources/slide_imgs/lec11' },
+  12: { path: 'resources/slides/Lec12_Robo_Cybersecurity_and_RegTech.pdf', pages: 40, imgDir: 'resources/slide_imgs/lec12' }
 };
 
 let state = loadState();

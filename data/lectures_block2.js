@@ -36,6 +36,31 @@ window.EF5560_LECTURES_BLOCK2 = [
         "bulletsEn": [
           "Block 2 roadmap: Payments (Alipay, Stripe · Class 10), Lending & Crowdfunding (WeBank, Kickstarter · Class 11), Robo-advice & Security/RegTech (Betterment, AQUMON, Darktrace · Class 12), and Digital Assets (Ledger, Aave, Circle, Tether · Classes 7–9).",
           "Common analytical lens: who pays the fee, who controls the assets, who bears losses, and whether net benefits exceed full technology and operating costs."
+        ],
+        "slideStart": 2,
+        "slideEnd": 9,
+        "slidePins": [
+          {
+            "p": 3,
+            "lbl": "Slide 3 · Financial Functions"
+          },
+          {
+            "p": 7,
+            "lbl": "Slide 7 · Cost Drivers"
+          }
+        ],
+        "takeawaysEn": [
+          "FinTech targets real financial frictions: information asymmetry, manual verification, settlement delays, and high fixed compliance/branch costs.",
+          "Digitization + automation lower marginal servicing cost, but credit risk and legal accountability do not vanish."
+        ],
+        "zhSummary": "金融科技解决的是信息不对称、人工核验、清算延迟和高固定成本等真实摩擦；自动化降低边际成本，但不消除信用风险与法律责任。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-w4",
+            "badge": "Slide 53 · Worked Calc",
+            "title": "Verification Cost and Loan Profit"
+          }
         ]
       },
       {
@@ -53,7 +78,23 @@ window.EF5560_LECTURES_BLOCK2 = [
           "en": "Average Cost = <span class=\"math-frac\"><span class=\"num\">Fixed Cost</span><span class=\"den\">Transactions</span></span> + Variable Cost",
           "zh": "单笔平均成本 = 固定成本 / 交易笔数 + 单笔可变成本（例：$10,000 / 100,000 + $0.05 = $0.15）"
         },
-        "callout": "Volume ≠ Revenue ≠ Profit：高交易额只代表业务流量规模，不代表平台盈利能力；固定成本摊薄能力决定了小额支付的商业可行性。"
+        "callout": "Volume ≠ Revenue ≠ Profit：高交易额只代表业务流量规模，不代表平台盈利能力；固定成本摊薄能力决定了小额支付的商业可行性。",
+        "slideStart": 10,
+        "slideEnd": 14,
+        "slidePins": [
+          {
+            "p": 10,
+            "lbl": "Slide 10 · Volume vs Revenue"
+          },
+          {
+            "p": 12,
+            "lbl": "Slide 12 · Scale Economies"
+          }
+        ],
+        "takeawaysEn": [
+          "Payment volume is NOT revenue: at 0.5% take rate, $1B volume generates $5M fee revenue; fixed platform costs spread over volume drive average cost down."
+        ],
+        "zhSummary": "交易流水绝不等于平台收入（0.5% 费率下 10 亿美元流水仅对应 500 万美元手续费）；固定研发/合规成本随规模摊薄形成规模经济。"
       },
       {
         "heading": "3. 货币三职能与 Bitcoin 的定位",
@@ -113,7 +154,23 @@ window.EF5560_LECTURES_BLOCK2 = [
               "商品与债务几乎仍以 USD 等法币计价，而非 BTC"
             ]
           ]
-        }
+        },
+        "slideStart": 15,
+        "slideEnd": 19,
+        "slidePins": [
+          {
+            "p": 16,
+            "lbl": "Slide 16 · 3 Money Functions"
+          },
+          {
+            "p": 18,
+            "lbl": "Slide 18 · Bitcoin Status"
+          }
+        ],
+        "takeawaysEn": [
+          "Money requires 3 functions: medium of exchange, unit of account, and store of value—high volatility prevents Bitcoin from serving as a mainstream unit of account or routine payment medium."
+        ],
+        "zhSummary": "货币需具备交易媒介、记账单位与价值储藏三职能；剧烈价格波动使比特币难以成为日常记账单位和主流支付媒介。"
       },
       {
         "heading": "4. 区块链核心机制：账本、哈希、签名与共识",
@@ -185,7 +242,28 @@ window.EF5560_LECTURES_BLOCK2 = [
               "其他节点独立校验规则；出块者无法让无效签名变有效"
             ]
           ]
-        }
+        },
+        "slideStart": 20,
+        "slideEnd": 27,
+        "slidePins": [
+          {
+            "p": 21,
+            "lbl": "Slide 21 · Hash & Ledger"
+          },
+          {
+            "p": 23,
+            "lbl": "Slide 23 · Digital Signature"
+          },
+          {
+            "p": 26,
+            "lbl": "Slide 26 · PoW vs PoS"
+          }
+        ],
+        "takeawaysEn": [
+          "Cryptographic hashes link blocks for tamper evidence; private keys sign transactions and public keys verify them without exposing the private key.",
+          "PoW secures Bitcoin via energy/hashrate cost; PoS secures Ethereum via staked capital & slashing."
+        ],
+        "zhSummary": "哈希链防篡改，私钥签名、公钥验证；PoW 靠算力能耗达成共识，PoS 靠质押资本与罚没机制维护安全。"
       },
       {
         "heading": "5. 托管授权失误与链上记录的商业边界",
@@ -237,7 +315,51 @@ window.EF5560_LECTURES_BLOCK2 = [
               "借款人及买方具备实际履约还款能力"
             ]
           ]
-        }
+        },
+        "slideStart": 28,
+        "slideEnd": 33,
+        "slidePins": [
+          {
+            "p": 28,
+            "lbl": "Slide 28 · Bybit & Ronin"
+          },
+          {
+            "p": 29,
+            "lbl": "Slide 29 · Custody MCQ"
+          },
+          {
+            "p": 32,
+            "lbl": "Slide 32 · Export Finance MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Major crypto losses (Bybit US$1.46bn, Ronin ~US$620m) stem from key-management and custody failures, not broken cryptography.",
+          "On-chain records prove who signed a message—they do NOT prove off-chain goods exist, legal title holds, or a borrower can repay."
+        ],
+        "zhSummary": "重大加密失窃多源于私钥托管与权限控制失效而非密码学被攻破；链上记录只能证明签名真实，不能证明链下货物存在或商业履约。",
+        "keepInMind": [
+          "A shared ledger can prevent duplicate financing claims across participating banks, but off-chain shipment and legal title still require verification."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-q1",
+            "badge": "Slide 29 · MCQ",
+            "title": "Custody and Access Control"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-q2",
+            "badge": "Slide 32 · MCQ",
+            "title": "Export Finance in China"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-q3",
+            "badge": "Slide 33 · MCQ",
+            "title": "A Shared Ledger for US Banks"
+          }
+        ]
       },
       {
         "heading": "6. 金融服务中的区块链案例与成本效益评估",
@@ -263,6 +385,69 @@ window.EF5560_LECTURES_BLOCK2 = [
         "bulletsEn": [
           "Duplicate receivables example (80% illustrative cap): on an RMB 1m receivable (max RMB 800k), if Bank A already advanced RMB 600k, Bank B has at most RMB 200k remaining capacity—provided participating banks report loans.",
           "DLR adoption math: $300k setup / ($180k savings − $60k running cost) = 2.5-year simple payback (excluding discounting/taxes, contingent on counterparty participation)."
+        ],
+        "slideStart": 34,
+        "slideEnd": 50,
+        "slidePins": [
+          {
+            "p": 37,
+            "lbl": "Slide 37 · Duplicate Financing"
+          },
+          {
+            "p": 45,
+            "lbl": "Slide 45 · Kinexys $32k"
+          },
+          {
+            "p": 46,
+            "lbl": "Slide 46 · TradeLens SA"
+          },
+          {
+            "p": 48,
+            "lbl": "Slide 48 · Broadridge DLR"
+          }
+        ],
+        "takeawaysEn": [
+          "SAFE cross-border receivables & Shenzhen e-invoices succeed by preventing duplicate claims; TradeLens shut down because competing shippers refused commercial adoption despite working tech.",
+          "Evaluate enterprise pilots against a proper control group and payback economics (Kinexys $32k/yr = $0.8m × 4%; Broadridge DLR intraday repo)."
+        ],
+        "zhSummary": "企业链成败取决于商业激励与参与方协同（外管局应收账款平台防重复融资，TradeLens 技术可行却因竞品不愿加入而关停）；评估试点必须有对照组和投入产出比。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-w1",
+            "badge": "Slide 37 · Worked Calc",
+            "title": "Duplicate Receivables Financing"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec06-sa1",
+            "badge": "Slide 46 · Short Answer",
+            "title": "Evaluating a Trade-Finance Platform"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-B4",
+            "badge": "Exam A · B4 (10m)",
+            "title": "Export Receivable Advance Cap & Off-Chain Verification"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A7",
+            "badge": "Exam B · A7",
+            "title": "Receivable Aggregate Advance Cap"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A8",
+            "badge": "Exam B · A8",
+            "title": "Preventing Duplicate Financing on a Shared Ledger"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A9",
+            "badge": "Exam B · A9",
+            "title": "Evaluating a Shared-Ledger Pilot without a Control Group"
+          }
         ]
       },
       {
@@ -275,7 +460,19 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Chinese Mainland supports enterprise blockchain applications and e-CNY initiatives while prohibiting domestic virtual-currency exchange and ICO services (PBoC et al., Notice [2026] No. 42); BTC and ETH are not legal tender.",
           "HKSAR licenses virtual-asset trading platforms (SFC VATP framework), permits regulated access including spot virtual-asset ETFs listed on HKEX in April 2024, and develops tokenized deposits and bonds."
-        ]
+        ],
+        "slideStart": 51,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 51,
+            "lbl": "Slide 51 · Mainland vs HKSAR"
+          }
+        ],
+        "takeawaysEn": [
+          "Mainland China separates enterprise/consortium blockchain (encouraged) from public crypto trading/mining (banned); HKSAR licenses regulated virtual-asset platforms, spot ETFs, and tokenized assets."
+        ],
+        "zhSummary": "两地监管边界清晰：内地鼓励联盟链/产业区块链但严禁加密货币交易与挖矿；香港在持牌合规框架下发展虚拟资产交易所、现货 ETF 与代币化。"
       }
     ],
     "examTraps": [
@@ -292,7 +489,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性案例）讲师以香港的士长期偏好现金为例说明规模经济：本地电子支付渗透率偏低、手续费较高且 T+2/T+3 结算，导致小额高频场景下司机不愿接受，对比内地超高交易规模摊薄单笔成本。",
       "（课堂说明性观点）讲师强调“若存在受信任的中心化机构，传统数据库最高效”，并指出 LLM 自动化提取单据字段正大幅降低链下数据接入区块链的摩擦。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec06_FinTech_Overview_and_Blockchain.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec07",
@@ -377,7 +576,42 @@ window.EF5560_LECTURES_BLOCK2 = [
             ]
           ]
         },
-        "callout": "减半对矿工总收入的算例：若减半前补贴占 80%、手续费占 20%，币价与手续费不变时补贴减半，矿工总收入下降 80% × 50% = 40%（而非 50%）。"
+        "callout": "减半对矿工总收入的算例：若减半前补贴占 80%、手续费占 20%，币价与手续费不变时补贴减半，矿工总收入下降 80% × 50% = 40%（而非 50%）。",
+        "slideStart": 2,
+        "slideEnd": 11,
+        "slidePins": [
+          {
+            "p": 4,
+            "lbl": "Slide 4 · 21M Cap & Halving"
+          },
+          {
+            "p": 7,
+            "lbl": "Slide 7 · BTC/BCH Fork"
+          },
+          {
+            "p": 11,
+            "lbl": "Slide 11 · Price & Supply"
+          }
+        ],
+        "takeawaysEn": [
+          "Bitcoin caps supply at 21M via block-height halvings every 210,000 blocks; circulating supply is lower due to permanently lost keys.",
+          "The 2017 BTC/BCH hard fork split governance over block size—holders prior to the fork received both chains, proving software scarcity still depends on social consensus."
+        ],
+        "zhSummary": "比特币通过每 21 万区块减半锁定 2100 万上限；2017 年 BTC/BCH 硬分叉说明软件规则和社区共识同样决定账本演进。",
+        "linkedQuestions": [
+          {
+            "kind": "examA",
+            "id": "examA-A8",
+            "badge": "Exam A · A8",
+            "title": "BTC / BCH 2017 Hard Fork"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-q2",
+            "badge": "Slide 28 · MCQ",
+            "title": "A Halving and Miner Revenue"
+          }
+        ]
       },
       {
         "heading": "2. 托管模式、比特币财库公司与矿企转型",
@@ -395,7 +629,55 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "New NAV/share = <span class=\"math-frac\"><span class=\"num\">$100m + $15m</span><span class=\"den\">10m + 1m</span></span> = $10.45 &nbsp; | &nbsp; Return if 50% Premium Vanishes = <span class=\"math-frac\"><span class=\"num\">100</span><span class=\"den\">150</span></span> &minus; 1 = &minus;33.3%",
           "zh": "高于 NAV 增发可增厚每股净资产（$10 → $10.45）；但若 50% 股价溢价消失，即使 BTC 价格不变，股东仍亏损 33.3%"
-        }
+        },
+        "slideStart": 12,
+        "slideEnd": 19,
+        "slidePins": [
+          {
+            "p": 13,
+            "lbl": "Slide 13 · Self vs Exchange Custody"
+          },
+          {
+            "p": 14,
+            "lbl": "Slide 14 · MSTR Premium"
+          },
+          {
+            "p": 15,
+            "lbl": "Slide 15 · Share Issue NAV"
+          },
+          {
+            "p": 16,
+            "lbl": "Slide 16 · Miner Economics"
+          }
+        ],
+        "takeawaysEn": [
+          "Self-custody (Ledger) eliminates exchange insolvency risk but creates irreversible key-loss risk; exchange custody requires checking legal asset segregation & creditor priority (on-chain wallet balance proves nothing about customer claims).",
+          "Issuing shares ABOVE NAV/share is accretive to BTC/share; issuing BELOW NAV/share is dilutive; miners pivot to AI data centers (IREN/Microsoft US$9.7bn) when halving compresses margins."
+        ],
+        "zhSummary": "自托管防交易所破产但怕丢私钥，交易所托管看法律隔离与债权顺位；高于 NAV 增发增厚每股净值、低于 NAV 增发则稀释；矿企减半后转向 AI 算力中心。",
+        "keepInMind": [
+          "On-chain cold-wallet balances at an insolvent exchange do NOT tell customers whether they will recover assets—custody contracts and creditor priority govern."
+        ],
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-q1",
+            "badge": "Slide 27 · MCQ",
+            "title": "A Bitcoin Holding Company's Premium"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A7",
+            "badge": "Exam A · A7",
+            "title": "Crypto Exchange Insolvency & Custody"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-C2",
+            "badge": "Exam B · C2 (10m)",
+            "title": "Bitcoin Treasury Company: Accretive vs. Dilutive Share Issue"
+          }
+        ]
       },
       {
         "heading": "3. Ethereum：智能合约、PoS 质押与净供给动态",
@@ -453,7 +735,52 @@ window.EF5560_LECTURES_BLOCK2 = [
               "能影响哪些协议决策、以及是否存在任何现金流权利"
             ]
           ]
-        }
+        },
+        "slideStart": 20,
+        "slideEnd": 29,
+        "slidePins": [
+          {
+            "p": 21,
+            "lbl": "Slide 21 · Smart Contracts & Oracles"
+          },
+          {
+            "p": 24,
+            "lbl": "Slide 24 · EIP-1559 & L2"
+          },
+          {
+            "p": 25,
+            "lbl": "Slide 25 · Staking −16.8%"
+          },
+          {
+            "p": 29,
+            "lbl": "Slide 29 · Staking MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Smart contracts execute deterministically on-chain, but external prices/events depend on oracles—wrong oracle data still triggers automated wrong payments.",
+          "Positive ETH staking yield (+4% in ETH) does NOT protect against USD price drops (−20% ETH price → 1.04 × 0.80 − 1 = −16.8% USD return)."
+        ],
+        "zhSummary": "智能合约严格按代码执行，但外部数据依赖预言机（数据错仍会自动错误付款）；币本位质押正收益无法抵消法币价格大跌（+4% 币息配 -20% 币价 = -16.8% 美元亏损）。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-w4",
+            "badge": "Slide 25 · Worked Calc",
+            "title": "Staking Yield and Dollar Return"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-q3",
+            "badge": "Slide 29 · MCQ",
+            "title": "Staking Income and Investment Risk"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-sa1",
+            "badge": "Slide 44 · Short Answer",
+            "title": "Automated Payment and Incorrect Data"
+          }
+        ]
       },
       {
         "heading": "4. 去中心化交易：AMM 恒定乘积定价与 Hyperliquid",
@@ -470,7 +797,36 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "x &middot; y = k &nbsp;&rArr;&nbsp; y<sub>after</sub> = <span class=\"math-frac\"><span class=\"num\">k</span><span class=\"den\">x &minus; &Delta;x</span></span> &nbsp; | &nbsp; Avg Price = <span class=\"math-frac\"><span class=\"num\">y<sub>after</sub> &minus; y</span><span class=\"den\">&Delta;x</span></span>",
           "zh": "恒定乘积 AMM 定价：池越深（k 越大），同额交易的价格滑点越小"
-        }
+        },
+        "slideStart": 30,
+        "slideEnd": 44,
+        "slidePins": [
+          {
+            "p": 36,
+            "lbl": "Slide 36 · Uniswap x·y=k"
+          },
+          {
+            "p": 40,
+            "lbl": "Slide 40 · LP Fee Income"
+          },
+          {
+            "p": 43,
+            "lbl": "Slide 43 · Exchange Economics"
+          }
+        ],
+        "takeawaysEn": [
+          "Uniswap AMM prices pools via x · y = k; LPs earn Volume × Fee% × Pool Share but face impermanent loss when prices diverge.",
+          "Trading volume ≠ exchange profit—evaluate net fee contribution after incentives and operating/compliance costs."
+        ],
+        "zhSummary": "AMM 按 x·y=k 自动做市，LP 赚取手续费分成但承担无常损失；交易所交易量不等于净利润。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-w5",
+            "badge": "Slide 26 & 40 · Worked Calc",
+            "title": "Network Fee & LP Fee Income"
+          }
+        ]
       },
       {
         "heading": "5. 合规接入渠道、非法资金流与 ML 合规筛查",
@@ -487,7 +843,36 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Precision = <span class=\"math-frac\"><span class=\"num\">Confirmed Suspicious</span><span class=\"den\">Total Flagged</span></span> = <span class=\"math-frac\"><span class=\"num\">20</span><span class=\"den\">100</span></span> = 20% &nbsp; | &nbsp; ETF 1Y Cost = <span class=\"math-frac\"><span class=\"num\">10,000 &times; 0.5% + 10 + 10</span><span class=\"den\">10,000</span></span> = 0.7%",
           "zh": "合规筛查精确率（仅衡量误报负担，不反映漏报）｜现货 ETF 年度显性费用占比示例"
-        }
+        },
+        "slideStart": 45,
+        "slideEnd": 50,
+        "slidePins": [
+          {
+            "p": 46,
+            "lbl": "Slide 46 · HKSAR Spot ETFs"
+          },
+          {
+            "p": 48,
+            "lbl": "Slide 48 · Illicit Flows"
+          },
+          {
+            "p": 52,
+            "lbl": "Slide 52 · ML AML 20% Precision"
+          }
+        ],
+        "takeawaysEn": [
+          "Stablecoins represent 84% of identified illicit crypto volume (≥$154bn), NOT 84% of all stablecoin activity—always check the denominator.",
+          "ML AML screening with 20% precision still requires human investigator capacity to triage false positives."
+        ],
+        "zhSummary": "稳定币占已识别非法流量的 84%（并非稳定币总流量的 84%，务必核查分母）；20% 精确率的 ML 反洗钱告警仍需人工合规复核。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec07-w6",
+            "badge": "Slide 43 & 52 · Worked Calc",
+            "title": "Exchange Contribution & AML Precision"
+          }
+        ]
       },
       {
         "heading": "6. 市场下行传导与非对称回本数学",
@@ -547,7 +932,19 @@ window.EF5560_LECTURES_BLOCK2 = [
               "收入取决于成交量与费率；剧烈抛售短期内反而可能推高成交量"
             ]
           ]
-        }
+        },
+        "slideStart": 51,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 53,
+            "lbl": "Slide 53 · Downturn & Loss Asymmetry"
+          }
+        ],
+        "takeawaysEn": [
+          "Loss asymmetry: a −50% drawdown requires +100% gain just to break even; crypto downturns transmit simultaneously across exchanges, miners, treasury stocks, and DeFi vaults."
+        ],
+        "zhSummary": "亏损不对称性：跌 50% 需要涨 100% 才能回本；加密熊市会同时向交易所、矿企、财库股与 DeFi 借贷仓位传导。"
       }
     ],
     "examTraps": [
@@ -565,7 +962,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性视角）讲师将比特币比作不产生现金流的“数字黄金”，指出投资者配置逻辑之一是对冲法币 M2 扩张，但也提醒许多用户丢失私钥导致实际流通量低于 2,100 万。",
       "（课堂说明性视角）讲师结合 2017–2018 年 ICO 乱象提醒“如果你看不懂收益从哪来，你就是收益来源”，强调区分真实协议收入与代币补贴。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec07_Bitcoin_and_Ethereum.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec08",
@@ -597,6 +996,35 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "DeFi runs swaps and collateralized borrowing directly from blockchain wallets on public ledgers. Total Value Locked (TVL) tracks assets inside protocol contracts—it is not equity, revenue, user activity, or liquidity, and can double-count recycled capital ($100 collateral in A + $60 borrowed and deposited in B = $160 TVL from $100 outside capital).",
           "Key DeFi risks center on safe execution (exploits, congestion), timely liquidation (price drops, oracle failures, thin buyers), and governance control over parameters and treasuries."
+        ],
+        "slideStart": 2,
+        "slideEnd": 12,
+        "slidePins": [
+          {
+            "p": 6,
+            "lbl": "Slide 6 · DeFi Risks"
+          },
+          {
+            "p": 10,
+            "lbl": "Slide 10 · TVL Double-Count"
+          },
+          {
+            "p": 26,
+            "lbl": "Slide 26 · TVL MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Stacked/re-deposited collateral inflates reported Combined TVL ($100 deposited in A → $60 borrowed & deposited in B = $160 TVL from only $100 outside capital).",
+          "Three core DeFi risks: smart-contract/oracle bugs, collateral/liquidation spirals, and governance/admin-key centralization."
+        ],
+        "zhSummary": "嵌套抵押借出再存入会虚增合并 TVL（100 美元外部资本可叠加出 160 美元 TVL）；DeFi 三大核心风险是合约/预言机漏洞、抵押清算螺旋与治理中心化。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-q2",
+            "badge": "Slide 26 · MCQ",
+            "title": "TVL and New Capital"
+          }
         ]
       },
       {
@@ -657,7 +1085,31 @@ window.EF5560_LECTURES_BLOCK2 = [
               "合同含糊或发行平台拒绝履约"
             ]
           ]
-        }
+        },
+        "slideStart": 13,
+        "slideEnd": 18,
+        "slidePins": [
+          {
+            "p": 14,
+            "lbl": "Slide 14 · NFT 3 Layers"
+          },
+          {
+            "p": 16,
+            "lbl": "Slide 16 · Holder Rights"
+          }
+        ],
+        "takeawaysEn": [
+          "NFTs separate three independent layers: (1) on-chain token ownership, (2) off-chain metadata/media persistence, and (3) legal IP/copyright license—verifying token ownership proves neither media access nor commercial rights."
+        ],
+        "zhSummary": "NFT 三权分离：链上代币所有权、链下媒体持久访问权、商业版权许可彼此独立，拥有代币不等于拥有版权或永久图片访问权。",
+        "linkedQuestions": [
+          {
+            "kind": "examA",
+            "id": "examA-A10",
+            "badge": "Exam A · A10",
+            "title": "NFT Rights Separation"
+          }
+        ]
       },
       {
         "heading": "3. RWA 代币化：三种挂钩结构与香港/国际实务案例",
@@ -675,7 +1127,76 @@ window.EF5560_LECTURES_BLOCK2 = [
           "Key cases: (1) Paxos PAXG (1 fine troy oz London vault gold; creation/redemption fees, no storage fee; physical redemption is separate; on-chain immutability cannot replace off-chain warehouse audits). (2) ChinaAMC HKD/USD Digital MMFs (24/7 PantherTrade secondary trading began 26 Oct 2026; 24/7 trading is not 24/7 redemption at NAV—selling 1,000 shares at HK$99.80 vs. HK$100 NAV loses HK$200 or 20 bp). (3) HKSAR Digital Green Bonds (HK$0.8bn in 2023 on GS DAP, HK$6bn in 2024, HK$10bn in 2025 on HSBC Orion with e-HKD/e-CNY DvP; HKSAR Government owes coupon/principal, not HSBC, and holders do not own the green projects).",
           "Regulatory milestones include HKMA’s Project Ensemble (Aug 2024) / EnsembleTX (Nov 2025) and CSRC Announcement [2026] No. 1 (Feb 2026) requiring domestic filing for offshore asset-backed security tokens backed by China assets."
         ],
-        "callout": "24/7 可转账（transferability）≠ 市场流动性（exit liquidity）：拆分更多份额或换一条链都无法解决流动性短缺，唯有引入有资金的买方与报价做市商才能改善退出。"
+        "callout": "24/7 可转账（transferability）≠ 市场流动性（exit liquidity）：拆分更多份额或换一条链都无法解决流动性短缺，唯有引入有资金的买方与报价做市商才能改善退出。",
+        "slideStart": 19,
+        "slideEnd": 33,
+        "slidePins": [
+          {
+            "p": 20,
+            "lbl": "Slide 20 · Paxos Gold MCQ"
+          },
+          {
+            "p": 24,
+            "lbl": "Slide 24 · ChinaAMC MMF"
+          },
+          {
+            "p": 27,
+            "lbl": "Slide 27 · 24/7 Liquidity MCQ"
+          },
+          {
+            "p": 31,
+            "lbl": "Slide 31 · Green Bond SA"
+          }
+        ],
+        "takeawaysEn": [
+          "Off-chain custody, legal enforceability, and independent audits still govern RWA backing (Paxos PAXG gold vault)—a token cannot verify a warehouse.",
+          "Tokenized MMF yield comes from underlying deposits/T-bills net of fees (NOT token transfer volume); 24/7 technical transferability does NOT guarantee weekend exit liquidity at NAV."
+        ],
+        "zhSummary": "RWA 代币无法验证链下仓库（仍靠托管、法律与审计）；代币化货基收益来自底层资产而非转账次数；7×24 可转账不等于周末能按净值无折价变现。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-q1",
+            "badge": "Slide 20 · MCQ",
+            "title": "Can a Token Verify the Warehouse?"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-q3",
+            "badge": "Slide 27 · MCQ",
+            "title": "Transferability and Market Liquidity"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-sa1",
+            "badge": "Slide 31 · Short Answer",
+            "title": "Evaluating a Tokenized Green Bond"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A9",
+            "badge": "Exam A · A9",
+            "title": "Source of Return in Tokenized MMF"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A10",
+            "badge": "Exam B · A10",
+            "title": "ChinaAMC Tokenized MMF Income"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A11",
+            "badge": "Exam B · A11",
+            "title": "Tokenized Fund Weekend Sale & Discount"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A12",
+            "badge": "Exam B · A12",
+            "title": "Verifying Vaulted Gold Token Backing"
+          }
+        ]
       },
       {
         "heading": "4. DeFi 借贷案例一：Sky（原 MakerDAO）与收益溯源",
@@ -692,7 +1213,32 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Sustainable Savings Yield = <span class=\"math-frac\"><span class=\"num\">Reserve Earnings + Borrower Fees &minus; Expenses</span><span class=\"den\">Savings Balances</span></span> = <span class=\"math-frac\"><span class=\"num\">6 + 4 &minus; 2</span><span class=\"den\">200</span></span> = 4%",
           "zh": "协议无补贴可持续储蓄收益率：高于该水平的派息必须由储备或补贴填补"
-        }
+        },
+        "slideStart": 34,
+        "slideEnd": 41,
+        "slidePins": [
+          {
+            "p": 39,
+            "lbl": "Slide 39 · Sky Yield"
+          },
+          {
+            "p": 41,
+            "lbl": "Slide 41 · Liquidation Ratio"
+          }
+        ],
+        "takeawaysEn": [
+          "Trace sustainable yield to real borrower/RWA cash flows (Sky stability fees + T-bills), not inflationary token emissions.",
+          "Over-collateralized vaults trigger liquidation ABOVE 100% collateralization (e.g. 125%–150%) to buffer price gaps and auction slippage."
+        ],
+        "zhSummary": "可持续收益必须溯源到底层借款利息或国债现金流（如 Sky）；超额抵押金库在抵押率高于 100% 时即触发清算，以缓冲价格跳空与拍卖滑点。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-w1",
+            "badge": "Slide 39 & 41 · Worked Calc",
+            "title": "Sky Savings Yield & Liquidation Ratio"
+          }
+        ]
       },
       {
         "heading": "5. DeFi 借贷案例二：Aave 健康因子、清算与资金利用率",
@@ -783,7 +1329,42 @@ window.EF5560_LECTURES_BLOCK2 = [
               "HF < 1，触发部分清算"
             ]
           ]
-        }
+        },
+        "slideStart": 42,
+        "slideEnd": 50,
+        "slidePins": [
+          {
+            "p": 44,
+            "lbl": "Slide 44 · Collateral & Losses SA"
+          },
+          {
+            "p": 46,
+            "lbl": "Slide 46 · Health Factor"
+          },
+          {
+            "p": 49,
+            "lbl": "Slide 49 · Pool Liquidity MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Aave liquidates when Health Factor = (Collateral × LT) / Debt < 1, paying liquidators a bonus (e.g. 5%).",
+          "Pool liquidity shortage (Deposits $100m − Borrows $85m = $15m cash vs. $30m withdrawal) is an operational/liquidity delay, NOT an immediate credit default loss."
+        ],
+        "zhSummary": "Aave 健康因子跌破 1 即触发清算并给清算人奖励；借贷池高利用率导致暂时提不出钱是流动性短缺，不等于底层借款发生信用违约亏损。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-sa2",
+            "badge": "Slide 44 · Short Answer",
+            "title": "Collateral Value and Loan Losses"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec08-q4",
+            "badge": "Slide 49 · MCQ",
+            "title": "Withdrawals from a Lending Pool"
+          }
+        ]
       },
       {
         "heading": "6. 协议重构启示与跨链桥风险",
@@ -795,7 +1376,19 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Both flagship DeFi protocols succeeded by redesigning their mechanisms: MakerDAO evolved into Sky (adapting governance to a broader balance sheet) and ETHLend rebuilt as Aave (replacing unscalable P2P matching with pooled liquidity).",
           "In a lock-and-mint bridge, 5 ETH locked on Ethereum backs 5 minted claim tokens on the destination chain. If the locked ETH is stolen, the bridged claim loses its backing even though the destination wallet still displays a balance."
-        ]
+        ],
+        "slideStart": 51,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 52,
+            "lbl": "Slide 52 · Cross-Chain Bridges"
+          }
+        ],
+        "takeawaysEn": [
+          "Lock-and-mint cross-chain bridges concentrate wrapped-asset backing in one bridge contract/multisig—compromising the bridge makes wrapped tokens on the destination chain unbacked."
+        ],
+        "zhSummary": "锁定-铸造跨链桥将全部底层资产集中于桥合约或多签，一旦桥被攻破，目标链上的封装代币即失去支撑。"
       }
     ],
     "examTraps": [
@@ -813,7 +1406,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性类比）讲师用“内地投资者无香港本地收入，抵押内地资产以获取香港链上凭证”类比跨链桥的锁定与铸造逻辑，强调两端验证机构可信度的重要性。",
       "（课堂说明性洞察）讲师提醒“去中心化金融往往并不完全去中心化”，因为协议参数由治理代币大户决定，但其约束在于若做出损害用户的决策，大户手中代币市值也会同步暴跌。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec08_DeFi_NFT_and_RWA.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec09",
@@ -901,7 +1496,36 @@ window.EF5560_LECTURES_BLOCK2 = [
               "智能合约与治理"
             ]
           ]
-        }
+        },
+        "slideStart": 2,
+        "slideEnd": 11,
+        "slidePins": [
+          {
+            "p": 4,
+            "lbl": "Slide 4 · 4 Functions"
+          },
+          {
+            "p": 8,
+            "lbl": "Slide 8 · 3 Designs"
+          },
+          {
+            "p": 28,
+            "lbl": "Slide 28 · Full Cost MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Three designs: fiat-backed (custody/reserve risk), crypto-collateralized (volatility/liquidation risk), and algorithmic (reflexive confidence spiral).",
+          "A stablecoin payment is only complete when funds are usable—full cost includes on-ramp, gas, FX spread, and off-ramp fees."
+        ],
+        "zhSummary": "稳定币分法币储备型、加密超额抵押型与算法型三类；稳定币支付必须算全链路成本（出入金、链上手续费、汇差），直到收款方真正可用才算完成。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-q2",
+            "badge": "Slide 28 · MCQ",
+            "title": "The Full Cost of a Stablecoin Payment"
+          }
+        ]
       },
       {
         "heading": "2. 算法稳定币的死亡螺旋：Terra/LUNA（2022）",
@@ -913,7 +1537,19 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "TerraUSD (UST) relied on burning UST to mint $1 of LUNA, assuming LUNA would retain market value and liquidity. When confidence fell in May 2022, mass redemptions expanded LUNA supply into collapsing demand, triggering a reflexive death spiral that spread via shared collateral and leverage.",
           "Core lesson: a claim cannot be stabilized by another claim whose value depends on confidence in the first."
-        ]
+        ],
+        "slideStart": 12,
+        "slideEnd": 16,
+        "slidePins": [
+          {
+            "p": 14,
+            "lbl": "Slide 14 · Terra/LUNA Spiral"
+          }
+        ],
+        "takeawaysEn": [
+          "TerraUSD (UST) relied on reflexive mint/burn with LUNA—once confidence broke, minting LUNA to redeem UST hyperinflated LUNA and collapsed the peg."
+        ],
+        "zhSummary": "算法稳定币 TerraUSD/LUNA 依赖信心与内生代币套利；信心一旦动摇，增发 LUNA 赎回 UST 立刻引发死亡螺旋。"
       },
       {
         "heading": "3. 商业模式对比：Circle 与 Tether 的储备收益与分发成本",
@@ -989,7 +1625,41 @@ window.EF5560_LECTURES_BLOCK2 = [
               "利率下行、合作方议价权、流通规模与监管"
             ]
           ]
-        }
+        },
+        "slideStart": 17,
+        "slideEnd": 27,
+        "slidePins": [
+          {
+            "p": 18,
+            "lbl": "Slide 18 · Circle vs Tether"
+          },
+          {
+            "p": 27,
+            "lbl": "Slide 27 · Distribution MCQ"
+          },
+          {
+            "p": 30,
+            "lbl": "Slide 30 · Rate Sensitivity"
+          }
+        ],
+        "takeawaysEn": [
+          "Fiat-backed issuers earn Reserve Base × Yield, making profits highly rate-sensitive; Circle shares substantial distribution fees (Coinbase) while Tether retains higher net margin with broader reserve assets."
+        ],
+        "zhSummary": "法币稳定币商业模式高度依赖利率（储备规模 × 收益率）；Circle 需支付高额分销分成，利润对降息与分成比例极敏感。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-q1",
+            "badge": "Slide 27 · MCQ",
+            "title": "Reserve Income after Distribution Costs"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-w1",
+            "badge": "Slide 30 · Worked Calc",
+            "title": "Reserve Income at Two Interest Rates"
+          }
+        ]
       },
       {
         "heading": "4. 银行通道风险、托管失窃与储备久期错配",
@@ -1003,6 +1673,53 @@ window.EF5560_LECTURES_BLOCK2 = [
           "During the March 2023 SVB crisis, Circle held $3.3bn (~8% of USDC reserves) at SVB; the 12 March US depositor backstop restored access to bank funds, but did not create deposit insurance for USDC holders.",
           "Binance’s 30 October 2026 ~US$6.3bn hot-wallet theft highlights that token reserves do not protect exchange accounts. Elliptic noted nearly all frozen funds were USDT/USDC because issuers can blacklist addresses—unlike BTC/native ETH—yet frozen does not mean returned.",
           "Even 100% backing in 10-year government bonds leaves run risk due to duration and liquidation losses under mass redemptions."
+        ],
+        "slideStart": 28,
+        "slideEnd": 35,
+        "slidePins": [
+          {
+            "p": 29,
+            "lbl": "Slide 29 · SVB & Duration Risk"
+          },
+          {
+            "p": 31,
+            "lbl": "Slide 31 · Arbitrage MCQ"
+          },
+          {
+            "p": 43,
+            "lbl": "Slide 43 · 100% Backing MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "100% face-value backing in long-duration bonds STILL faces run risk (mark-to-market losses if rates rise); SVB ($3.3bn USDC cash) showed bank-deposit exposure lacks pass-through deposit insurance.",
+          "Secondary-market discounts persist over weekends when primary redemption is restricted to approved institutional clients on banking hours (plus minimums/fees)."
+        ],
+        "zhSummary": "100% 面值储备若投长期债券仍有久期挤兑风险；受限于银行营业时间、机构准入门槛与赎回费用，二级市场周末折价无法被瞬间套利抹平。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-q3",
+            "badge": "Slide 31 · MCQ",
+            "title": "Redemption Arbitrage"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-q4",
+            "badge": "Slide 43 · MCQ",
+            "title": "Is 100% Backing Enough?"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A13",
+            "badge": "Exam B · A13",
+            "title": "Persistent Weekend Stablecoin Discount"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-B4",
+            "badge": "Exam B · B4 (10m)",
+            "title": "Stablecoin Redemption Overstatement & Backup Isolation"
+          }
         ]
       },
       {
@@ -1016,7 +1733,19 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "The US GENIUS Act (signed 18 July 2025) mandates at least 1:1 eligible liquid reserves and monthly reserve reports examined by a registered accounting firm. Tether reported ~$141bn direct/indirect T-bill exposure (31 Mar 2026), while Circle holds most reserves in a government money-market fund.",
           "In HKSAR, the first two issuer licences (10 April 2026) contrast partner distribution (Anchorpoint Financial’s HKDAP via authorized distributors) with existing bank-customer distribution (HSBC HK via PayMe and HSBC HK App)."
-        ]
+        ],
+        "slideStart": 36,
+        "slideEnd": 40,
+        "slidePins": [
+          {
+            "p": 37,
+            "lbl": "Slide 37 · GENIUS Act & HKSAR"
+          }
+        ],
+        "takeawaysEn": [
+          "U.S. GENIUS Act (Jul 2025) & HKSAR Stablecoin licensing (Anchorpoint HKDAP, HSBC HK) mandate 1:1 high-quality liquid reserves, segregated custody, and par redemption rights."
+        ],
+        "zhSummary": "美国 GENIUS 法案与香港稳定币发牌制度均要求 1:1 高流动性储备、资产隔离托管与按面值赎回保障。"
       },
       {
         "heading": "6. CBDC 架构、商业银行资产负债表冲击与 e-CNY 2.0",
@@ -1088,7 +1817,64 @@ window.EF5560_LECTURES_BLOCK2 = [
               "商户接受深度或对微信/支付宝的替代程度"
             ]
           ]
-        }
+        },
+        "slideStart": 41,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 41,
+            "lbl": "Slide 41 · BIS 93 CBs"
+          },
+          {
+            "p": 45,
+            "lbl": "Slide 45 · Bank Balance Sheet"
+          },
+          {
+            "p": 47,
+            "lbl": "Slide 47 · Wallet Outage SA"
+          },
+          {
+            "p": 49,
+            "lbl": "Slide 49 · e-CNY Adoption SA"
+          }
+        ],
+        "takeawaysEn": [
+          "Retail CBDC is a direct liability of the central bank (unlike commercial bank deposits); deposit conversion into CBDC shrinks bank reserves & deposits equally (funding outflow, NOT immediate equity loss).",
+          "Wallet app outage is operational availability risk (not loss of monetary claim); cumulative e-CNY registrations do NOT measure active repeat payment use."
+        ],
+        "zhSummary": "零售 CBDC 是央行直接负债；存款转为 CBDC 减少商业银行存款与准备金但不直接减损股东权益；钱包宕机属运营可用性风险；累计注册数不代表活跃复购采用。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-sa1",
+            "badge": "Slide 47 · Short Answer",
+            "title": "Who Bears the Wallet Outage?"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec09-sa2",
+            "badge": "Slide 49 · Short Answer",
+            "title": "Wallet Registrations and Payment Use"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A11",
+            "badge": "Exam A · A11",
+            "title": "Retail CBDC vs. Commercial Bank Deposits"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A12",
+            "badge": "Exam A · A12",
+            "title": "Measuring e-CNY Payment Adoption"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A13",
+            "badge": "Exam A · A13",
+            "title": "Wallet Outage vs. Underlying Monetary Claim"
+          }
+        ]
       }
     ],
     "examTraps": [
@@ -1105,7 +1891,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性类比）讲师将美元稳定币与香港联汇制度（7.75–7.85 区间、美元储备支持）类比，并指出稳定币市场因规模经济天然向 USDT/USDC 双寡头集中，类似内地支付宝与微信支付。",
       "（课堂说明性观点）讲师提到 e-CNY 在政府精准发放消费补贴与探索离线支付方面具有潜在制度优势，但在日常零售端仍面临微信支付与支付宝极强的使用习惯壁垒。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec09_Stablecoins_and_CBDCs.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec10",
@@ -1136,6 +1924,31 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "A HK$100 card purchase with a 2% fee (HK$98 merchant payout) passes through initiation, authorization, clearing, and settlement. Instant customer-facing approval is not final settlement; acquirers may settle the next day and charge back fraud.",
           "Adoption depends on network reach, reliability, transparent pricing, and dispute recovery—instant finality reduces reversibility, and speed alone never guarantees adoption."
+        ],
+        "slideStart": 2,
+        "slideEnd": 12,
+        "slidePins": [
+          {
+            "p": 5,
+            "lbl": "Slide 5 · 4 Payment Stages"
+          },
+          {
+            "p": 23,
+            "lbl": "Slide 23 · Auth ≠ Settlement MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Four stages: Authorization (instant approval) → Clearing (netting instructions) → Settlement (final funds transfer) → Post-settlement (disputes/chargebacks).",
+          "Instant checkout approval is NEVER final settlement and does not eliminate fraud or chargeback risk."
+        ],
+        "zhSummary": "支付分授权、清算、结算与事后争议四阶段；收银台秒级授权成功绝不等于资金最终不可逆结算，也不消除欺诈与拒付风险。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec10-q1",
+            "badge": "Slide 23 · MCQ",
+            "title": "Is Instant Approval Final Payment?"
+          }
         ]
       },
       {
@@ -1204,7 +2017,35 @@ window.EF5560_LECTURES_BLOCK2 = [
               "防诈骗、系统韧性与商户受理碎片化"
             ]
           ]
-        }
+        },
+        "slideStart": 13,
+        "slideEnd": 25,
+        "slidePins": [
+          {
+            "p": 15,
+            "lbl": "Slide 15 · Interface vs Rail"
+          },
+          {
+            "p": 19,
+            "lbl": "Slide 19 · Global Models"
+          },
+          {
+            "p": 31,
+            "lbl": "Slide 31 · Same QR MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Front-end interface (QR code / NFC tap) is completely separate from the underlying payment rail (card network, FPS fast transfer, or SVF wallet balance)—the same QR code can settle on totally different rails."
+        ],
+        "zhSummary": "前端扫码/NFC 交互界面与后端清算通道完全独立，同一个二维码背后可能走卡组织、FPS 转数快或储值钱包（SVF）等截然不同的轨道。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec10-q3",
+            "badge": "Slide 31 · MCQ",
+            "title": "The Same QR Code, Different Payment Rails"
+          }
+        ]
       },
       {
         "heading": "3. Stripe、支付盈利瀑布与反欺诈阈值决策",
@@ -1221,7 +2062,37 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Processor Retention = Payment &times; (Merchant Fee &minus; Interchange &minus; Scheme Fee) = $200 &times; (2.5% &minus; 1.6% &minus; 0.3%) = $1.20",
           "zh": "支付处理商运营成本前净留存收入（$5.00 毛费中 $3.80 归发卡行与卡组织）"
-        }
+        },
+        "slideStart": 26,
+        "slideEnd": 33,
+        "slidePins": [
+          {
+            "p": 28,
+            "lbl": "Slide 28 · Stripe $1.9T"
+          },
+          {
+            "p": 30,
+            "lbl": "Slide 30 · Processor Fee MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Processor Retained Revenue = (MDR − Interchange Fee − Network Fee) × Volume; gross payment volume ($1.9T Stripe) is NOT net revenue."
+        ],
+        "zhSummary": "收单机构留存收入 = (商户扣率 MDR − 发卡行交换费 − 卡组织费) × 交易额；总处理流水（如 Stripe 1.9 万亿美元）绝不等于净收入。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec10-q2",
+            "badge": "Slide 30 · MCQ",
+            "title": "Payment Fees and Processor Revenue"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-B3",
+            "badge": "Exam B · B3 (10m)",
+            "title": "Card Processor Retained Revenue & Payment Connect"
+          }
+        ]
       },
       {
         "heading": "4. 跨境支付摩擦、Payment Connect 与账期本质区分",
@@ -1234,6 +2105,30 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Correspondent banking adds transfer fees, intermediary deductions, FX spreads, and multi-bank screening delays. Launched 22 June 2025, Mainland–HKSAR Payment Connect links FPS and IBPS for real-time small-value remittances without creating a new wallet or asset; banks retain KYC, AML, FX, and quota checks.",
           "A fast transfer cannot fix late commercial payment: if a carmaker pays RMB 1m on day 180 instead of day 60, a one-second transfer still leaves a 120-day working-capital gap requiring receivables finance (Class 11)."
+        ],
+        "slideStart": 34,
+        "slideEnd": 42,
+        "slidePins": [
+          {
+            "p": 37,
+            "lbl": "Slide 37 · Payment Connect"
+          },
+          {
+            "p": 41,
+            "lbl": "Slide 41 · Correspondents SA"
+          }
+        ],
+        "takeawaysEn": [
+          "Mainland–HKSAR Payment Connect (22 Jun 2025) removes correspondent-bank hops, yet FX conversion spread, AML/sanctions screening, capital controls, and dispute resolution still remain."
+        ],
+        "zhSummary": "跨境支付通（2025 年 6 月上线）去掉了代理行中转，但汇兑点差、反洗钱/制裁筛查、资本管制与争议处理等跨境摩擦依然存在。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec10-sa1",
+            "badge": "Slide 41 · Short Answer",
+            "title": "What Remains after Removing Correspondents?"
+          }
         ]
       },
       {
@@ -1251,7 +2146,37 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Expected Contribution = Merchant Fee &minus; Funding &minus; ECL &minus; Servicing = 40 &minus; 10 &minus; 20 &minus; 5 = HK$5",
           "zh": "HK$1,000 免息四期 BNPL 算例（商户实收 HK$960）：若预期信用损失由 HK$20 升至 HK$30，贡献即由 +HK$5 转为 −HK$5"
-        }
+        },
+        "slideStart": 43,
+        "slideEnd": 49,
+        "slidePins": [
+          {
+            "p": 45,
+            "lbl": "Slide 45 · Open Banking"
+          },
+          {
+            "p": 48,
+            "lbl": "Slide 48 · BNPL Unit Econ"
+          }
+        ],
+        "takeawaysEn": [
+          "BNPL Unit Contribution = Merchant Fee − Funding − ECL − Servicing: because margins are razor-thin, a modest rise in credit losses or funding rates can flip profit negative even if purchase volume stays unchanged."
+        ],
+        "zhSummary": "BNPL 单笔利润极薄（商户费 − 资金 − 预期信用损失 − 服务费），即便交易量不变，违约率或资金利率小幅上升就会迅速转亏。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec10-w1",
+            "badge": "Slide 48 · Worked Calc",
+            "title": "BNPL One Checkout"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-C2",
+            "badge": "Exam A · C2 (10m)",
+            "title": "BNPL Unit Economics & Credit-Loss Sensitivity"
+          }
+        ]
       },
       {
         "heading": "6. 稳定币跨境支付规模、Open USD 与 AI Agent 支付",
@@ -1268,7 +2193,23 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Break-even Yield = <span class=\"math-frac\"><span class=\"num\">Operating Cost</span><span class=\"den\">Reserves &times; (1 &minus; Partner Share)</span></span> = <span class=\"math-frac\"><span class=\"num\">$1m</span><span class=\"den\">$100m &times; 50%</span></span> = 2%",
           "zh": "收益分成型稳定币发行商的盈亏平衡利率：若市场利率跌破 2%，发行商即录得营业亏损"
-        }
+        },
+        "slideStart": 50,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 51,
+            "lbl": "Slide 51 · BCG $350–550B"
+          },
+          {
+            "p": 53,
+            "lbl": "Slide 53 · AI Agent x402/ACP"
+          }
+        ],
+        "takeawaysEn": [
+          "Real stablecoin payments (BCG/Allium: US$350–550bn = 0.18–0.28% of $200tn global payments; B2B 40%, C2C 25%, C2B 25%, B2C 10%) are still a tiny fraction of global volume; AI agent protocols (x402/ACP) still require spending limits and dispute accountability."
+        ],
+        "zhSummary": "稳定币真实支付仅占全球 200 万亿美元支付额的 0.18–0.28%；AI 代理自动支付协议（x402/ACP）仍需授权限额与争议追责机制。"
       }
     ],
     "examTraps": [
@@ -1285,7 +2226,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性对比）讲师将 QR 码称为推动普惠金融的关键创新——街边小店仅需打印二维码即可低成本收款，无需购置昂贵的 NFC 刷卡终端。",
       "（课堂说明性洞察）讲师提醒“所谓免费的服务往往隐含其他环节的成本”，例如美国信用卡的高额返现本质上依赖高商户费与逾期循环利息补贴。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec10_Payment_Systems.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec11",
@@ -1316,6 +2259,34 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Small online sellers lack long credit histories, while fixed branch underwriting costs make small loans uneconomic. Platform cash-flow data reveal sales, seasonality, and disputes, but miss off-platform debts and default recoveries.",
           "Applying Block 1 discipline: build predictors strictly from pre-approval data, evaluate out-of-sample on later cohorts after full 12-month observation periods, and remember variable importance does not prove causality. HKMA’s CDI evidence shows consent-based commercial data help underwriting, with the caveat that bank-level CDI adoption is not a loan-level treatment indicator."
+        ],
+        "slideStart": 2,
+        "slideEnd": 11,
+        "slidePins": [
+          {
+            "p": 5,
+            "lbl": "Slide 5 · Thin-File Data"
+          },
+          {
+            "p": 21,
+            "lbl": "Slide 21 · HKMA CDI"
+          },
+          {
+            "p": 24,
+            "lbl": "Slide 24 · Model Improve MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Alternative data (payment flows, invoices, CDI) helps underwrite thin-file SMEs, but proving an AI credit model truly improved requires untouched out-of-sample / out-of-time tests (not just lower in-sample error)."
+        ],
+        "zhSummary": "替代数据帮助服务缺乏传统征信的小微企业，但要证明 AI 信用模型真正改进，必须看样本外与跨时间检验（与 Block 1 纪律一脉相承）。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-q1",
+            "badge": "Slide 24 · MCQ",
+            "title": "Did the AI Model Really Improve?"
+          }
         ]
       },
       {
@@ -1384,7 +2355,37 @@ window.EF5560_LECTURES_BLOCK2 = [
               "偿付能力审查、合规行为与运营韧性"
             ]
           ]
-        }
+        },
+        "slideStart": 12,
+        "slideEnd": 20,
+        "slidePins": [
+          {
+            "p": 15,
+            "lbl": "Slide 15 · Upstart / WeBank"
+          },
+          {
+            "p": 19,
+            "lbl": "Slide 19 · WeBank +$10 Calc"
+          }
+        ],
+        "takeawaysEn": [
+          "Compare balance-sheet digital banks (WeBank, WeLab) vs. marketplace originators (Upstart/LendingClub): marketplace lenders face severe funding-concentration risk if a major partner pulls out."
+        ],
+        "zhSummary": "区分表内数字银行与助贷/撮合平台：撮合平台高度依赖外部资金方，一旦大资金方撤出将面临断贷危机。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-w1",
+            "badge": "Slide 19 · Worked Calc",
+            "title": "WeBank Small-Loan Unit Contribution"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-sa2",
+            "badge": "Slide 52 · Short Answer",
+            "title": "A Lending Platform Loses a Funder"
+          }
+        ]
       },
       {
         "heading": "3. 贷款单位经济、损失分担与模型校准",
@@ -1402,7 +2403,66 @@ window.EF5560_LECTURES_BLOCK2 = [
           "en": "Expected Profit = Interest &minus; Funding &minus; Operating &minus; (PD &times; LGD &times; Principal)",
           "zh": "单笔贷款税前预期利润（例：$80 − $30 − $15 − 4% × 50% × $1,000 = $15）"
         },
-        "callout": "Aave vs. WeBank 借贷本质对比：Aave（Class 8）靠链上超额加密抵押品决定额度，ETH 暴跌会在借款人尚未逾期前触发自动清算；WeBank 微业贷靠企业现金流评估无抵押信用，风险爆发于销售下滑导致的逾期坏账。"
+        "callout": "Aave vs. WeBank 借贷本质对比：Aave（Class 8）靠链上超额加密抵押品决定额度，ETH 暴跌会在借款人尚未逾期前触发自动清算；WeBank 微业贷靠企业现金流评估无抵押信用，风险爆发于销售下滑导致的逾期坏账。",
+        "slideStart": 21,
+        "slideEnd": 29,
+        "slidePins": [
+          {
+            "p": 26,
+            "lbl": "Slide 26 · Expected Profit MCQ"
+          },
+          {
+            "p": 27,
+            "lbl": "Slide 27 · First-Loss MCQ"
+          },
+          {
+            "p": 47,
+            "lbl": "Slide 47 · Calibration MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Expected Profit = Interest − Funding − OpEx − ECL (where ECL = PD × LGD × Principal); a partner bank supplying funding does NOT mean the platform bears zero credit risk if a first-loss guarantee exists.",
+          "Ranking (AUC) and Calibration (predicted PD vs. realized default rate) are separate: good ranking with over-predicted PD still misprices loans and rejects profitable borrowers."
+        ],
+        "zhSummary": "单笔预期利润需扣除 ECL=PD×LGD×本金；合作银行出资不等于平台零信用风险（首损兜底会保留信用风险）；排序能力（AUC）与概率校准是两回事。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-q2",
+            "badge": "Slide 26 · MCQ",
+            "title": "Expected Profit on One Loan"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-q3",
+            "badge": "Slide 27 · MCQ",
+            "title": "Funding and Retained Credit Risk"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-q4",
+            "badge": "Slide 47 · MCQ",
+            "title": "A Credit Model after Launch"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-B3",
+            "badge": "Exam A · B3 (10m)",
+            "title": "Credit Model Ranking vs. Calibration & Loan Pricing"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A14",
+            "badge": "Exam B · A14",
+            "title": "Credit Model Over-Predicting Default Rates"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A15",
+            "badge": "Exam B · A15",
+            "title": "First-Loss Guarantee Loss Allocation"
+          }
+        ]
       },
       {
         "heading": "4. 众筹的四类权利结构：Kickstarter、Kiva 与 Affirm",
@@ -1472,7 +2532,31 @@ window.EF5560_LECTURES_BLOCK2 = [
               "信用审查、资金匹配、贷后服务、违约与放贷牌照"
             ]
           ]
-        }
+        },
+        "slideStart": 30,
+        "slideEnd": 39,
+        "slidePins": [
+          {
+            "p": 32,
+            "lbl": "Slide 32 · Kickstarter 5% Fee"
+          },
+          {
+            "p": 38,
+            "lbl": "Slide 38 · Threshold SA"
+          }
+        ],
+        "takeawaysEn": [
+          "Four crowdfunding claims: donation, reward (Kickstarter), debt (Kiva), equity; an all-or-nothing threshold only proves minimum pledged demand—it NEVER guarantees manufacturing quality or delivery."
+        ],
+        "zhSummary": "众筹分捐赠、回报、债权、股权四类；全有或全无门槛只证明达到最低认捐需求，绝不保证项目能按时生产交付。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec11-sa1",
+            "badge": "Slide 38 · Short Answer",
+            "title": "What Did the Funding Threshold Prove?"
+          }
+        ]
       },
       {
         "heading": "5. 发票买断融资与应收账款质押的区别",
@@ -1484,7 +2568,19 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Distinguish invoice purchase (Bank A buys the entire HK$1m claim on Invoice R-104 at a discount; a shared registry verifies Alice still owns it) from receivable-backed lending (Class 6’s 80% cap leaving Bank B at most RMB 200k after Bank A’s RMB 600k loan).",
           "In both contracts, a shared registry helps prevent duplicate financing or double sale, but never replaces credit assessment of whether the underlying buyer can pay."
-        ]
+        ],
+        "slideStart": 40,
+        "slideEnd": 46,
+        "slidePins": [
+          {
+            "p": 42,
+            "lbl": "Slide 42 · Factoring vs Lending"
+          }
+        ],
+        "takeawaysEn": [
+          "Invoice purchase (factoring) transfers ownership of the receivable (often without recourse); receivable-backed lending keeps the borrower primarily liable with the invoice as collateral."
+        ],
+        "zhSummary": "保理买断转让应收账款所有权，而应收账款质押贷款仍以借款人为主债务人、发票仅作抵押担保。"
       },
       {
         "heading": "6. 跨辖区监管边界、运营韧性与压力测试",
@@ -1496,7 +2592,23 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Both HKSAR (prudential licensing, OR-2 resilience, consent-based CDI; outsourcing does not transfer accountability) and Chinese Mainland (NFRA 2025 notice, PIPL) require identifying the regulated lender, lawful data basis, and ultimate loss bearer.",
           "A 30-second approval without clear consent, affordability checks, or adverse-action reasons is a regulatory failure. During outages, pause or queue new approvals while keeping repayments running. Stress-test growth against borrower defaults, funding withdrawal, acquisition-cost inflation, and control failures."
-        ]
+        ],
+        "slideStart": 47,
+        "slideEnd": 54,
+        "slidePins": [
+          {
+            "p": 49,
+            "lbl": "Slide 49 · HKMA vs NFRA"
+          },
+          {
+            "p": 51,
+            "lbl": "Slide 51 · Stress Shocks"
+          }
+        ],
+        "takeawaysEn": [
+          "Dual-regime oversight: HKSAR (HKMA OR-2 operational resilience & CDI consent) vs. Mainland (NFRA co-lending rules Oct 2025 & PIPL); stress-test PD spikes, funding rate jumps, and partner exits."
+        ],
+        "zhSummary": "香港侧重 HKMA 运营韧性与 CDI 数据授权，内地侧重金融监管总局助贷新规与个人信息保护；压力测试须覆盖违约率飙升、资金成本跳升与资金方撤出。"
       }
     ],
     "examTraps": [
@@ -1513,7 +2625,9 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性洞察）讲师指出传统银行不愿服务年轻客群与小微商户，根本原因在于无论贷款金额大小，KYC 与人工尽调成本相近；金融科技靠替代数据与自动化填补了这一普惠缺口。",
       "（课堂说明性视角）讲师结合“双十一”高并发宕机案例提醒：贷款机构遇到系统故障时，首要原则是暂停新授信但必须维持正常还款通道，避免引发无辜逾期争议。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec11_Lending_and_Crowdfunding.pdf",
+    "totalSlides": 54
   },
   {
     "id": "lec12",
@@ -1551,7 +2665,60 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Rebalancing Cost = c &times; (|% Sold| + |% Bought|) = 0.001 &times; (0.10 + 0.10) = 0.02% (2 bp)",
           "zh": "组合再平衡交易成本（衔接 Class 5 换手成本计算；频率越高累计摩擦越大）"
-        }
+        },
+        "slideStart": 2,
+        "slideEnd": 10,
+        "slidePins": [
+          {
+            "p": 4,
+            "lbl": "Slide 4 · Small Account $2.50"
+          },
+          {
+            "p": 7,
+            "lbl": "Slide 7 · Willingness vs Capacity"
+          },
+          {
+            "p": 10,
+            "lbl": "Slide 10 · Rebalancing 2 bp"
+          }
+        ],
+        "takeawaysEn": [
+          "Willingness to take risk (questionnaire) ≠ Capacity for loss (objective near-term cash obligation like home purchase or loan repayment)—near-term cash needs strictly constrain portfolio risk.",
+          "Break-Even AUM* = Annual Fixed Costs / (Advisory Fee Rate − Variable Servicing Rate)."
+        ],
+        "zhSummary": "主观风险偏好（问卷）不等于客观亏损承受能力（短期买房/还贷刚性支出严格限制风险敞口）；智能投顾盈亏平衡规模 = 固定成本 / (管理费率 − 可变费率)。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-q1",
+            "badge": "Slide 16 · MCQ",
+            "title": "Risk Preference and Capacity for Loss"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-w1",
+            "badge": "Slide 16 · Worked Calc",
+            "title": "Robo-Adviser Break-Even AUM"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A14",
+            "badge": "Exam A · A14",
+            "title": "Robo-Adviser: Willingness vs. Capacity for Loss"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A16",
+            "badge": "Exam A · A16",
+            "title": "Robo-Adviser Break-Even AUM"
+          },
+          {
+            "kind": "examB",
+            "id": "examB-A16",
+            "badge": "Exam B · A16",
+            "title": "Robo-Adviser Near-Term Repayment Constraint"
+          }
+        ]
       },
       {
         "heading": "2. 智能投顾商业模式：Betterment 与余额宝（Yu’e Bao）",
@@ -1563,7 +2730,23 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "Betterment tiers pricing between Digital (0.25%/yr for ≥$24k balance or ≥$200/month recurring deposits, else $5/month) and Premium ($100k minimum, 0.65% on first $1m with CFP access).",
           "Yu’e Bao (Alipay + Tianhong Asset Management, June 2013) shows distribution and 1-yuan convenience can dominate portfolio novelty, while reminding users that an in-app money-market fund is not a bank deposit."
-        ]
+        ],
+        "slideStart": 11,
+        "slideEnd": 17,
+        "slidePins": [
+          {
+            "p": 12,
+            "lbl": "Slide 12 · Betterment Fees"
+          },
+          {
+            "p": 14,
+            "lbl": "Slide 14 · Yu'e Bao Distribution"
+          }
+        ],
+        "takeawaysEn": [
+          "Standalone robo-advisers (Betterment 0.25%/yr or $5/mo; Premium 0.65%) face high customer acquisition costs; embedded distribution (Yu'e Bao inside Alipay) solves acquisition at massive scale."
+        ],
+        "zhSummary": "独立智能投顾获客成本高、单客收费低；余额宝依托支付宝场景嵌入解决了获客与规模瓶颈。"
       },
       {
         "heading": "3. 金融网络安全：CIA 三要素、事件响应与运营韧性",
@@ -1624,7 +2807,42 @@ window.EF5560_LECTURES_BLOCK2 = [
               "无黑客攻击也会停服；需外部供应商协同恢复演练"
             ]
           ]
-        }
+        },
+        "slideStart": 18,
+        "slideEnd": 28,
+        "slidePins": [
+          {
+            "p": 19,
+            "lbl": "Slide 19 · CIA Triad"
+          },
+          {
+            "p": 24,
+            "lbl": "Slide 24 · Darktrace Alerts"
+          },
+          {
+            "p": 27,
+            "lbl": "Slide 27 · Ransomware MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "CIA Triad (Confidentiality, Integrity, Availability) + 3 risk sources: stolen credentials, unpatched software (Equifax 2017), and third-party vendor updates (CrowdStrike Jul 2024).",
+          "Shared-credential backups get encrypted alongside production during ransomware—require immutable/segregated backups + regular restore drills; alert reduction is meaningless without checking missed incidents."
+        ],
+        "zhSummary": "网络安全围绕 CIA 三要素与三类风险源；同权限备份会被勒索软件一并加密，必须用权限分离的不可变隔离备份并定期演练；减少告警不能以漏报真实攻击为代价。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-q2",
+            "badge": "Slide 27 · MCQ",
+            "title": "Recovery after Ransomware"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-w2",
+            "badge": "Slide 24 · Worked Calc",
+            "title": "Darktrace Alert Reduction Evaluation"
+          }
+        ]
       },
       {
         "heading": "4. RegTech 合规科技：KYC、AML 与制裁筛查",
@@ -1636,6 +2854,41 @@ window.EF5560_LECTURES_BLOCK2 = [
         "paragraphsEn": [
           "RegTech automates KYC, AML monitoring, and sanctions screening to cut repetitive work, stay current with list updates, and preserve audit trails. Even when using external verification software (e.g., Persona in an illustrative WeLab Bank onboarding flow), the bank sets decision rules and retains accountability.",
           "When a sanctions alert matches on name but differs on date of birth with an unverified ID, neither auto-reject nor auto-close: verify identity evidence, document the review, and escalate unresolved doubt. When 40 alerts exceed 10 daily reviews, the remaining 30 require triage and interim controls."
+        ],
+        "slideStart": 29,
+        "slideEnd": 35,
+        "slidePins": [
+          {
+            "p": 31,
+            "lbl": "Slide 31 · KYC/AML Pipeline"
+          },
+          {
+            "p": 34,
+            "lbl": "Slide 34 · 40 vs 10 Queue"
+          },
+          {
+            "p": 35,
+            "lbl": "Slide 35 · Sanctions MCQ"
+          }
+        ],
+        "takeawaysEn": [
+          "Partial sanctions match (same name, differing DOB) must NOT be auto-cleared or blindly rejected—escalate to documented manual review using secondary identifiers.",
+          "Vendor software or automation never transfers legal & compliance accountability away from the licensed financial institution."
+        ],
+        "zhSummary": "制裁筛查遇到同名不同出生日期时，不可自动放行也不可盲目拒单，须升级人工复核次级身份信息；外包软件绝不转移持牌机构的法律合规责任。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-q3",
+            "badge": "Slide 35 · MCQ",
+            "title": "A Possible Sanctions Match"
+          },
+          {
+            "kind": "examA",
+            "id": "examA-A15",
+            "badge": "Exam A · A15",
+            "title": "RegTech Sanctions Screening Alert"
+          }
         ]
       },
       {
@@ -1653,7 +2906,37 @@ window.EF5560_LECTURES_BLOCK2 = [
         "formula": {
           "en": "Revenue Growth = <span class=\"math-frac\"><span class=\"num\">120</span><span class=\"den\">100</span></span> &minus; 1 = 20% &nbsp; (Point-in-Time Available: 15 Mar 2026, NOT 31 Dec 2025)",
           "zh": "LLM 提取指标必须核对单位、保留原文溯源并严格以“首次发布日”为可用时点"
-        }
+        },
+        "slideStart": 36,
+        "slideEnd": 38,
+        "slidePins": [
+          {
+            "p": 36,
+            "lbl": "Slide 36 · LLM Data Audit SA"
+          },
+          {
+            "p": 38,
+            "lbl": "Slide 38 · LLM Terms Audit SA"
+          }
+        ],
+        "takeawaysEn": [
+          "Audit LLM financial extractions for point-in-time filing dates, units, and hallucinations; audit LLM redemption summaries against exact legal clauses (cut-off times, institutional-only gates, fee caps)."
+        ],
+        "zhSummary": "审计 LLM 财报提取重点查公告日期、单位与幻觉；审计 LLM 赎回条款摘要必须核对原始法律条文中的截单时间、机构准入门槛与费用上限。",
+        "linkedQuestions": [
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-sa1",
+            "badge": "Slide 36 · Short Answer",
+            "title": "LLM Audit: Financial-Data Extraction"
+          },
+          {
+            "kind": "inclass",
+            "id": "ic-lec12-sa2",
+            "badge": "Slide 38 · Short Answer",
+            "title": "LLM Audit: Reading of Redemption Terms"
+          }
+        ]
       },
       {
         "heading": "6. FinTech 公司分析六维画布与全课程综合",
@@ -1729,7 +3012,19 @@ window.EF5560_LECTURES_BLOCK2 = [
               "哪些壁垒是传统银行、大平台或新进入者难以复制的？"
             ]
           ]
-        }
+        },
+        "slideStart": 39,
+        "slideEnd": 40,
+        "slidePins": [
+          {
+            "p": 39,
+            "lbl": "Slide 39 · 6-Row FinTech Canvas"
+          }
+        ],
+        "takeawaysEn": [
+          "Apply the 6-Row FinTech Case Canvas across any exam case: Economic Function → Architecture/Rails → Unit Economics → Key Risks → Controls & Regulation → Measurable Evidence."
+        ],
+        "zhSummary": "用六行金融科技案例画布（金融功能 → 技术架构 → 单位经济 → 核心风险 → 控制与监管 → 可量化证据）统领全课程案例分析题。"
       }
     ],
     "examTraps": [
@@ -1747,6 +3042,8 @@ window.EF5560_LECTURES_BLOCK2 = [
     "classroomContext": [
       "（课堂说明性视角）讲师指出 AI 同时降低了黑客攻击门槛与初级编程门槛，使得网络安全与金融合规（因规则高频更新且需人类担责）成为难以被完全替代的核心能力领域。",
       "（课堂说明性演进）讲师回顾了金融文本分析的三代演进——从早期词典计数、LDA 主题模型到当代 LLM 信息提取，强调 LLM 极大降低了非结构化财报与新闻转化为预测因子的门槛，但仍须严格把关数据准确度与发布时点。"
-    ]
+    ],
+    "pdfPath": "resources/slides/Lec12_Robo_Cybersecurity_and_RegTech.pdf",
+    "totalSlides": 40
   }
 ];
