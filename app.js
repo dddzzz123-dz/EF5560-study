@@ -1910,12 +1910,20 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.onclick = function () { switchView(btn.getAttribute('data-view')); };
   });
 
-  // Top utility bar
-  document.getElementById('toggle-tree-btn').onclick = function () {
-    const activeSplit = document.querySelector('#view-' + currentView + ' .explorer-split');
-    if (activeSplit) activeSplit.classList.toggle('tree-hidden');
-  };
-  document.getElementById('reset-split-btn').onclick = resetSplits;
+  // Directory collapse/expand buttons (inside each module's toolbar & tree header so they work in Focus Mode too!)
+  document.querySelectorAll('[data-toggle-tree]').forEach(function (btn) {
+    btn.onclick = function () {
+      const viewKey = btn.getAttribute('data-toggle-tree');
+      const split = document.querySelector('[data-view-split="' + viewKey + '"]');
+      if (!split) return;
+      const hidden = split.classList.toggle('tree-hidden');
+      document.querySelectorAll('.explorer-toolbar [data-toggle-tree="' + viewKey + '"]').forEach(function (tb) {
+        tb.classList.toggle('active-depress', !hidden);
+      });
+    };
+  });
+  const resetSplitBtn = document.getElementById('reset-split-btn');
+  if (resetSplitBtn) resetSplitBtn.onclick = resetSplits;
   document.getElementById('focus-mode-btn').onclick = function () { toggleFocusMode(); };
   document.getElementById('open-guide-btn').onclick = function () { openTour(0); };
   document.getElementById('theme-toggle-btn').onclick = toggleTheme;

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EF5560 · FinTech &amp; AI in Finance</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23111827'/><text x='50' y='66' text-anchor='middle' font-family='Georgia,serif' font-size='48' font-weight='bold' fill='%23FFFFFF'>EF</text></svg>" />
-  <link rel="stylesheet" href="styles.css?v=20261203a" />
+  <link rel="stylesheet" href="styles.css?v=20261203b" />
 </head>
 <body>
   <div class="win-desktop">
@@ -21,7 +21,6 @@
 
         <div class="masthead-controls win-menubar">
           <div class="mb-left">
-            <button class="mb-item" id="toggle-tree-btn" title="折叠或展开左侧目录">目录</button>
             <button class="mb-item" id="reset-split-btn" title="恢复默认侧栏宽度" style="display:none;">复位</button>
             <button class="mb-item" id="focus-mode-btn" title="全屏专注模式 (Esc 退出)">全屏专注</button>
             <button class="mb-item" id="open-notepad-btn" onclick="toggleNotepad()" title="打开个人笔记本（选中任意文字后右键可快速摘录）">笔记本 (<span id="np-top-count">0</span>)</button>
@@ -67,6 +66,8 @@
         <!-- MODULE 1: SYSTEMATIC LEARNING (SLIDE-ANCHORED READER + ANSWER PANEL) -->
         <section class="app-pane active" id="view-learn">
           <div class="explorer-toolbar">
+            <button class="w98-btn sm active-depress" data-toggle-tree="learn" title="收起或展开左侧课程目录（全屏专注模式也可用）">目录</button>
+            <span class="tb-sep"></span>
             <button class="w98-btn sm" id="learn-prev-btn">← 上一讲</button>
             <button class="w98-btn sm" id="learn-next-btn">下一讲 →</button>
             <span class="tb-sep"></span>
@@ -84,7 +85,7 @@
           <!-- SLIDE-ANCHORED READING VIEW -->
           <div class="explorer-split" id="learn-split" data-view-split="learn">
             <aside class="tree-pane" id="learn-tree-pane">
-              <div class="pane-cap">Syllabus · Class 01–12</div>
+              <div class="pane-cap"><span>Syllabus · Class 01–12</span><button class="pane-cap-btn" data-toggle-tree="learn" title="收起目录">«</button></div>
               <div class="tree-legend">★ 模拟卷 A/B 高频考点</div>
               <div class="tree-scroll" id="syllabus-tree"></div>
             </aside>
@@ -129,6 +130,8 @@
         <!-- MODULE 2: IN-CLASS QUESTION BANK (SEAMLESS SINGLE-SCROLL FLOW) -->
         <section class="app-pane" id="view-exercises">
           <div class="explorer-toolbar">
+            <button class="w98-btn sm active-depress" data-toggle-tree="exercises" title="收起或展开左侧题目目录">目录</button>
+            <span class="tb-sep"></span>
             <button class="w98-btn sm" id="ex-prev-btn">← 上一题</button>
             <button class="w98-btn sm" id="ex-next-btn">下一题 →</button>
             <span class="tb-sep"></span>
@@ -143,7 +146,7 @@
 
           <div class="explorer-split" id="ex-split" data-view-split="exercises">
             <aside class="tree-pane" id="ex-tree-pane">
-              <div class="pane-cap">In-Class Bank · 76 Qs</div>
+              <div class="pane-cap"><span>In-Class Bank · 76 Qs</span><button class="pane-cap-btn" data-toggle-tree="exercises" title="收起目录">«</button></div>
               <div class="ex-cat-bar" id="ex-filter-chips"></div>
               <div class="tree-scroll" id="ex-sidebar-list"></div>
             </aside>
@@ -161,6 +164,8 @@
         <!-- MODULE 3: PRACTICE EXAMS A & B (SEAMLESS PAPER FLOW + 2-HR TIMED MODE) -->
         <section class="app-pane" id="view-exam">
           <div class="explorer-toolbar" id="exam-toolbar">
+            <button class="w98-btn sm active-depress" data-toggle-tree="exam" title="收起或展开左侧试卷目录">目录</button>
+            <span class="tb-sep"></span>
             <div class="radio-group" id="exam-mode-toggle">
               <button class="w98-btn sm active-depress" data-mode="practice" id="exam-mode-practice-btn">逐题精练</button>
               <button class="w98-btn sm" data-mode="timed" id="exam-mode-timed-btn">2小时限时模考</button>
@@ -179,7 +184,7 @@
 
           <div class="explorer-split" id="exam-split" data-view-split="exam">
             <aside class="tree-pane" id="exam-tree-pane">
-              <div class="pane-cap" id="exam-tree-cap">Practice Exam A (22 Qs)</div>
+              <div class="pane-cap"><span id="exam-tree-cap">Practice Exam A (22 Qs)</span><button class="pane-cap-btn" data-toggle-tree="exam" title="收起目录">«</button></div>
               <div class="tree-scroll" id="exam-sidebar-list"></div>
             </aside>
             <div class="win-splitter win-split-h" data-split-h="exam"></div>
@@ -402,7 +407,7 @@
   <script src="calc_grader.js?v=20261203a"></script>
   <script src="workbench.js?v=20261203a"></script>
   <script src="mock_exam.js?v=20261203a"></script>
-  <script src="app.js?v=20261203a"></script>
+  <script src="app.js?v=20261203b"></script>
   <script src="notes_pad.js?v=20261203a"></script>
 </body>
 </html>
